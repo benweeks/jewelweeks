@@ -72,6 +72,7 @@ a:hover{text-decoration-thickness:2px}
 .row{display:grid;gap:clamp(16px,2.6vw,32px);align-items:start}.row.r3{grid-template-columns:repeat(3,1fr)}.row.r4{grid-template-columns:repeat(4,1fr)}
 .single{width:min(100%,384px);margin:0 auto}
 .ph{display:block;background:var(--surface);cursor:zoom-in}
+.ph.nozoom{cursor:default}
 .ph img{display:block;width:100%;height:auto}
 
 /* 5 about: one section, her words, quotes set as quotes */
@@ -198,9 +199,23 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 2
   let set = [], i = 0, title = "";
   const show = () => { img.src = set[i].getAttribute("href"); img.alt = title + ", photo " + (i + 1); cap.textContent = title + "  " + (i + 1) + " / " + set.length; };
   const close = () => { lb.classList.remove("open"); document.body.style.overflow = ""; };
+  // Only offer zoom where the viewer shows the photo at least 20% wider than the page does.
+  // The viewer never upscales, and fits within the viewport minus .lb padding (32px wide, 120px tall).
+  const ZOOM = 1.2;
+  const mark = () => document.querySelectorAll("a.ph").forEach(a => {
+    const im = a.querySelector("img"), nw = +im.getAttribute("width"), nh = +im.getAttribute("height");
+    const shown = nw * Math.min(1, (innerWidth - 32) / nw, (innerHeight - 120) / nh);
+    const z = shown >= im.getBoundingClientRect().width * ZOOM;
+    a.classList.toggle("nozoom", !z);
+    if (z) { a.removeAttribute("tabindex"); a.removeAttribute("aria-disabled"); }
+    else { a.setAttribute("tabindex", "-1"); a.setAttribute("aria-disabled", "true"); }
+  });
+  let raf = 0; addEventListener("resize", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(mark); });
+  mark();
   document.addEventListener("click", e => {
     const a = e.target.closest("a.ph"); if (!a) return;
     e.preventDefault();
+    if (a.classList.contains("nozoom")) return;
     const album = a.closest(".album");
     set = [...album.querySelectorAll("a.ph")].sort((x, y) => x.dataset.i - y.dataset.i);
     title = album.querySelector("h2").textContent; i = set.indexOf(a); show();
