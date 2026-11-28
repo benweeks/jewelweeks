@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jewel weeks</title>
+<meta name="description" content="Based in Toronto, I specialize in bringing cozy vintage elements  in harmony with clean minimalism. Please get in touch if you want to learn about working with me.&quot;If we are lucky, our decorating reflects our families, passions, our collections- our lives. It's not just how our homes look, but how they work, enhancing our daily routines, offering comfort and sanctuary, and being at the centre of our memories.&quot;-Gael Towey, Creative Director, Martha Stewart Living&quot;If you wisely invest in beauty, it will remain with you all the days of your life.&quot; -Frank Lloyd Wright">
+<link rel="canonical" href="https://jewelweeks.ca/">
+<meta property="og:title" content="jewel weeks">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jewelweeks.ca/">
+<meta property="og:image" content="https://jewelweeks.ca/img/roncesvalles-residence-7.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"jewel weeks","description":"interior decorating","url":"https://jewelweeks.ca/","email":"jewel@jewelweeks.ca","areaServed":"Toronto","image":"https://jewelweeks.ca/img/roncesvalles-residence-7.jpg"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, image-first interior portfolio; a faithful rebuild of Krop's Waverly theme
+   IDEA: a scattered-but-ordered album wall, one large photo beside a stack of small ones
+   PICTURE: the project photographs themselves
+   COLOUR and TYPE: Waverly's near-black #161616 hero, white albums; Figtree stands in for Canada Type Gibson
+   LAYOUT: fixed menu + info icons, full-screen title, albums in alternating 256/563 columns */
+:root{color-scheme:light;--ink:#161616;--mute:#666;--line:#e6e6e6;--wash:#f3f2f0;--head:"Figtree","canada-type-gibson",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:#fff;color:var(--ink);font:300 18px/1.55 Helvetica,Arial,sans-serif;overflow-x:clip}
+p,li{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance;margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+/* fixed bar */
+.bar{position:fixed;inset:0 0 auto;z-index:20;height:90px;display:flex;align-items:center;justify-content:space-between;padding:0 max(5.5vw,16px);color:#cecece;transition:background .3s,color .3s}
+.bar.solid{background:#fff;color:var(--ink)}
+.bar button{width:48px;height:48px;display:grid;place-items:center}
+.bar svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.2}
+.bar .now{position:absolute;left:50%;top:14px;transform:translateX(-50%);font:400 clamp(17px,2.2vw,22px)/1.2 var(--head);text-transform:uppercase;letter-spacing:.01em;white-space:nowrap;opacity:0;transition:opacity .3s}
+.bar.solid .now{opacity:1}
+.bar .cta[hidden]{display:none}
+.bar .right{display:flex;align-items:center;gap:8px}
+.bar .cta{font:400 15px/1 var(--head);text-transform:uppercase;letter-spacing:.04em;text-decoration:none;padding:12px 16px;border:1px solid currentColor;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;transition:background-color .2s,color .2s}
+.bar:not(.solid) .cta:hover,.bar:not(.solid) .cta:focus-visible{background:#fff;color:var(--ink)}
+.bar.solid .cta:hover,.bar.solid .cta:focus-visible{background:var(--ink);color:#fff}
+.contact dl{display:grid;grid-template-columns:auto auto;gap:6px 20px;margin:0}
+.contact dt{color:var(--mute)}
+.contact dd{margin:0;font-variant-numeric:tabular-nums}
+@media (max-width:420px){.bar .cta{padding:10px 12px;font-size:13px}}
+
+/* hero */
+.hero{min-height:100svh;background:var(--ink);color:#fff;display:grid;place-content:center;text-align:center;padding:120px 16px}
+.hero h1{font:700 clamp(40px,6vw,61px)/1.05 var(--head);text-transform:uppercase;letter-spacing:.01em}
+.hero h2{font:400 clamp(20px,3vw,30px)/1.2 var(--head);text-transform:uppercase;letter-spacing:.01em;margin-top:.5em}
+
+/* albums */
+.album{padding:110px max(5vw,16px) 40px}
+.album>h3{font:700 clamp(24px,3vw,36px)/1.1 var(--head);text-transform:uppercase;letter-spacing:.01em;text-align:center;margin-bottom:48px}
+.wall{max-width:853px;margin:0 auto;display:grid;gap:34px}
+.grp{display:grid;grid-template-columns:256fr 563fr;gap:34px;align-items:start}
+.grp.flip{grid-template-columns:563fr 256fr}
+.grp.flip .big{order:-1}
+.stack{display:grid;gap:34px}
+.single{width:min(100%,384px);margin:0 auto}
+.ph{display:block;width:100%;padding:0;background:var(--wash);cursor:zoom-in}
+.ph img{display:block;width:100%;height:auto}
+.ph.empty{aspect-ratio:2/3;cursor:default}
+.stack .ph.empty{aspect-ratio:4/3}
+
+/* about */
+.about{padding:110px max(5vw,16px) 120px;display:grid;justify-items:center}
+.about h3{font:700 clamp(24px,3vw,36px)/1.1 var(--head);text-transform:uppercase;letter-spacing:.01em;margin-bottom:28px}
+.about p{max-width:65ch;margin:0}
+
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:15px;color:var(--mute)}
+footer a{text-underline-offset:3px}
+
+/* overlays */
+.ov{position:fixed;inset:0;z-index:40;background:#fff;overflow:auto;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.ov.open{opacity:1;visibility:visible}
+.ov .x{position:absolute;top:21px;right:max(5.5vw,16px);width:48px;height:48px;font-size:34px;line-height:1}
+.menu{display:grid;place-content:center;text-align:center;gap:22px;padding:110px 16px}
+.menu a{font:300 clamp(24px,3.4vw,32px)/1.2 var(--head);text-transform:uppercase;letter-spacing:.006em;text-decoration:none}
+.menu a:hover,.menu a:focus-visible{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.menu small{font-size:.55em;color:var(--mute);vertical-align:.4em;margin-left:.3em}
+.info{max-width:720px;margin:0 auto;padding:120px 24px 80px}
+.info h3{font:700 clamp(28px,4vw,40px)/1.1 var(--head);text-transform:uppercase;margin-bottom:8px}
+.info .sub{font:400 20px/1.3 var(--head);text-transform:uppercase;color:var(--mute);margin:0 0 36px}
+.info h4{font:700 15px/1.3 var(--head);text-transform:uppercase;letter-spacing:.02em;margin:40px 0 10px}
+.info p{margin:0 0 14px;max-width:65ch}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin:0}
+.info dt{color:var(--mute)}
+.info dd{margin:0;font-variant-numeric:tabular-nums}
+
+.lb{background:rgba(22,22,22,.96);display:grid;place-items:center;padding:70px 16px 40px}
+.lb .x{color:#fff}
+.lb img{max-width:100%;max-height:calc(100svh - 120px);width:auto;height:auto}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:64px;color:#fff;font-size:40px}
+.lb .prev{left:8px}.lb .next{right:8px}
+.lb .cap{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#cecece;font:400 14px var(--head);text-transform:uppercase;letter-spacing:.03em}
+
+@media (max-width:600px){
+  .grp,.grp.flip{grid-template-columns:1fr}
+  .grp.flip .big{order:0}
+  .stack{grid-template-columns:1fr 1fr;gap:16px}
+  .wall,.grp{gap:16px}
+  .bar .now{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <button id="menuBtn" aria-label="Menu" aria-controls="menu"><svg viewBox="0 0 28 28"><path d="M3 9h22M3 14h22M3 19h16"/></svg></button>
+  <span class="now" id="now" aria-hidden="true"></span>
+  <span class="right"><a class="cta" href="#contact" hidden>Get in touch</a>
+  <button id="infoBtn" aria-label="Information" aria-controls="info"><svg viewBox="0 0 28 28"><circle cx="14" cy="14" r="12"/><path d="M14 12.5v8M14 8.2v.4"/></svg></button></span>
+</header>
+
+<section class="hero" id="top">
+  <h1>jewel weeks</h1>
+  <h2>interior decorating</h2>
+</section>
+
+<main id="albums"><section class="album" id="little-italy-condo" data-title="Little Italy Condo"><h3>Little Italy Condo</h3><div class="wall"><div class="grp"><div class="stack"><a class="ph" href="img/little-italy-condo-2.jpg" data-i="1"><img src="img/little-italy-condo-2.jpg" alt="Little Italy Condo, image 2" loading="lazy" width="384" height="559"></a><a class="ph" href="img/little-italy-condo-3.jpg" data-i="2"><img src="img/little-italy-condo-3.jpg" alt="Little Italy Condo, image 3" loading="lazy" width="384" height="576"></a><a class="ph" href="img/little-italy-condo-4.jpg" data-i="3"><img src="img/little-italy-condo-4.jpg" alt="Little Italy Condo, image 4" loading="lazy" width="384" height="576"></a></div><div class="big"><a class="ph" href="img/little-italy-condo-1.jpg" data-i="0"><img src="img/little-italy-condo-1.jpg" alt="Little Italy Condo, image 1" loading="lazy" width="576" height="384"></a></div></div><div class="grp flip"><div class="stack"><a class="ph" href="img/little-italy-condo-6.jpg" data-i="5"><img src="img/little-italy-condo-6.jpg" alt="Little Italy Condo, image 6" loading="lazy" width="576" height="384"></a><a class="ph" href="img/little-italy-condo-7.jpg" data-i="6"><img src="img/little-italy-condo-7.jpg" alt="Little Italy Condo, image 7" loading="lazy" width="1080" height="1600"></a><a class="ph" href="img/little-italy-condo-8.jpg" data-i="7"><img src="img/little-italy-condo-8.jpg" alt="Little Italy Condo, image 8" loading="lazy" width="384" height="559"></a></div><div class="big"><a class="ph" href="img/little-italy-condo-5.jpg" data-i="4"><img src="img/little-italy-condo-5.jpg" alt="Little Italy Condo, image 5" loading="lazy" width="576" height="384"></a></div></div><div class="grp"><div class="stack"><a class="ph" href="img/little-italy-condo-10.jpg" data-i="9"><img src="img/little-italy-condo-10.jpg" alt="Little Italy Condo, image 10" loading="lazy" width="1074" height="1600"></a><a class="ph" href="img/little-italy-condo-11.jpg" data-i="10"><img src="img/little-italy-condo-11.jpg" alt="Little Italy Condo, image 11" loading="lazy" width="384" height="559"></a></div><div class="big"><a class="ph" href="img/little-italy-condo-9.jpg" data-i="8"><img src="img/little-italy-condo-9.jpg" alt="Little Italy Condo, image 9" loading="lazy" width="576" height="384"></a></div></div></div></section><section class="album" id="lakeshore-loft" data-title="Lakeshore Loft"><h3>Lakeshore Loft</h3><div class="wall"><div class="grp"><div class="stack"><a class="ph" href="img/lakeshore-loft-2.jpg" data-i="1"><img src="img/lakeshore-loft-2.jpg" alt="Lakeshore Loft, image 2" loading="lazy" width="384" height="576"></a><a class="ph" href="img/lakeshore-loft-3.jpg" data-i="2"><img src="img/lakeshore-loft-3.jpg" alt="Lakeshore Loft, image 3" loading="lazy" width="576" height="384"></a><a class="ph" href="img/lakeshore-loft-4.jpg" data-i="3"><img src="img/lakeshore-loft-4.jpg" alt="Lakeshore Loft, image 4" loading="lazy" width="384" height="576"></a></div><div class="big"><a class="ph" href="img/lakeshore-loft-1.jpg" data-i="0"><img src="img/lakeshore-loft-1.jpg" alt="Lakeshore Loft, image 1" loading="lazy" width="1066" height="1600"></a></div></div><div class="grp flip"><div class="stack"><a class="ph" href="img/lakeshore-loft-6.jpg" data-i="5"><img src="img/lakeshore-loft-6.jpg" alt="Lakeshore Loft, image 6" loading="lazy" width="384" height="576"></a><a class="ph" href="img/lakeshore-loft-7.jpg" data-i="6"><img src="img/lakeshore-loft-7.jpg" alt="Lakeshore Loft, image 7" loading="lazy" width="576" height="384"></a><a class="ph" href="img/lakeshore-loft-8.jpg" data-i="7"><img src="img/lakeshore-loft-8.jpg" alt="Lakeshore Loft, image 8" loading="lazy" width="384" height="573"></a></div><div class="big"><a class="ph" href="img/lakeshore-loft-5.jpg" data-i="4"><img src="img/lakeshore-loft-5.jpg" alt="Lakeshore Loft, image 5" loading="lazy" width="384" height="576"></a></div></div><div class="grp"><div class="stack"><a class="ph" href="img/lakeshore-loft-10.jpg" data-i="9"><img src="img/lakeshore-loft-10.jpg" alt="Lakeshore Loft, image 10" loading="lazy" width="384" height="576"></a><a class="ph" href="img/lakeshore-loft-11.jpg" data-i="10"><img src="img/lakeshore-loft-11.jpg" alt="Lakeshore Loft, image 11" loading="lazy" width="384" height="576"></a></div><div class="big"><a class="ph" href="img/lakeshore-loft-9.jpg" data-i="8"><img src="img/lakeshore-loft-9.jpg" alt="Lakeshore Loft, image 9" loading="lazy" width="576" height="389"></a></div></div></div></section><section class="album" id="roncesvalles-residence" data-title="Roncesvalles Residence"><h3>Roncesvalles Residence</h3><div class="wall"><div class="grp"><div class="stack"><a class="ph" href="img/roncesvalles-residence-2.jpg" data-i="1"><img src="img/roncesvalles-residence-2.jpg" alt="Roncesvalles Residence, image 2" loading="lazy" width="1067" height="1600"></a><a class="ph" href="img/roncesvalles-residence-3.jpg" data-i="2"><img src="img/roncesvalles-residence-3.jpg" alt="Roncesvalles Residence, image 3" loading="lazy" width="1067" height="1600"></a><a class="ph" href="img/roncesvalles-residence-4.jpg" data-i="3"><img src="img/roncesvalles-residence-4.jpg" alt="Roncesvalles Residence, image 4" loading="lazy" width="1067" height="1600"></a></div><div class="big"><a class="ph" href="img/roncesvalles-residence-1.jpg" data-i="0"><img src="img/roncesvalles-residence-1.jpg" alt="Roncesvalles Residence, image 1" loading="lazy" width="1067" height="1600"></a></div></div><div class="grp flip"><div class="stack"><a class="ph" href="img/roncesvalles-residence-6.jpg" data-i="5"><img src="img/roncesvalles-residence-6.jpg" alt="Roncesvalles Residence, image 6" loading="lazy" width="1067" height="1600"></a><a class="ph" href="img/roncesvalles-residence-7.jpg" data-i="6"><img src="img/roncesvalles-residence-7.jpg" alt="Roncesvalles Residence, image 7" loading="lazy" width="1600" height="1067"></a><a class="ph" href="img/roncesvalles-residence-8.jpg" data-i="7"><img src="img/roncesvalles-residence-8.jpg" alt="Roncesvalles Residence, image 8" loading="lazy" width="1600" height="1066"></a></div><div class="big"><a class="ph" href="img/roncesvalles-residence-5.jpg" data-i="4"><img src="img/roncesvalles-residence-5.jpg" alt="Roncesvalles Residence, image 5" loading="lazy" width="1067" height="1600"></a></div></div><div class="grp"><div class="stack"><a class="ph" href="img/roncesvalles-residence-10.jpg" data-i="9"><img src="img/roncesvalles-residence-10.jpg" alt="Roncesvalles Residence, image 10" loading="lazy" width="1067" height="1600"></a><a class="ph" href="img/roncesvalles-residence-11.jpg" data-i="10"><img src="img/roncesvalles-residence-11.jpg" alt="Roncesvalles Residence, image 11" loading="lazy" width="1067" height="1600"></a></div><div class="big"><a class="ph" href="img/roncesvalles-residence-9.jpg" data-i="8"><img src="img/roncesvalles-residence-9.jpg" alt="Roncesvalles Residence, image 9" loading="lazy" width="1067" height="1600"></a></div></div></div></section><section class="album" id="urban-baby-room" data-title="Urban baby room"><h3>Urban baby room</h3><div class="wall"><div class="grp"><div class="stack"><a class="ph" href="img/urban-baby-room-2.jpg" data-i="1"><img src="img/urban-baby-room-2.jpg" alt="Urban baby room, image 2" loading="lazy" width="576" height="864"></a><a class="ph" href="img/urban-baby-room-3.jpg" data-i="2"><img src="img/urban-baby-room-3.jpg" alt="Urban baby room, image 3" loading="lazy" width="576" height="864"></a><a class="ph" href="img/urban-baby-room-4.jpg" data-i="3"><img src="img/urban-baby-room-4.jpg" alt="Urban baby room, image 4" loading="lazy" width="576" height="864"></a></div><div class="big"><a class="ph" href="img/urban-baby-room-1.jpg" data-i="0"><img src="img/urban-baby-room-1.jpg" alt="Urban baby room, image 1" loading="lazy" width="576" height="864"></a></div></div></div></section></main>
+
+<section class="about" id="about-me" data-title="About me">
+  <h3>About me</h3>
+  <p>After graduating with a BSc in psychology from the University of Toronto in 2008, I began to pursue my life-long interest in decorating and design. I specialize in bringing cozy vintage elements  in harmony with more minimalistic modern sensibilities. If you want to learn about working with me and rates, please contact me.</p>
+</section>
+
+<section class="about contact" id="contact" data-title="Contact Jewel">
+  <h3>Contact Jewel</h3>
+  <dl>
+    <dt>email</dt><dd><a href="mailto:jewel@jewelweeks.ca">jewel@jewelweeks.ca</a></dd>
+    <dt>phone</dt><dd><!-- TODO new number --><a href="tel:+14164084325">416 408-4325</a></dd>
+  </dl>
+</section>
+
+<footer>
+  <span>Photography by <a href="http://grasshopperreps.com/aristea-rizakos/">Aristea Rizakos</a></span>
+  <a href="https://www.jewelweeks.ca">www.jewelweeks.ca</a>
+</footer>
+
+<div class="ov" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+  <button class="x" data-close aria-label="Close">×</button>
+  <nav class="menu" id="menuList"><a href="#little-italy-condo">Little Italy Condo<small>11</small></a><a href="#lakeshore-loft">Lakeshore Loft<small>11</small></a><a href="#roncesvalles-residence">Roncesvalles Residence<small>11</small></a><a href="#urban-baby-room">Urban baby room<small>4</small></a><a href="#about-me">About me</a><a href="#contact">Contact Jewel</a></nav>
+</div>
+
+<div class="ov" id="info" role="dialog" aria-modal="true" aria-label="Information">
+  <button class="x" data-close aria-label="Close">×</button>
+  <div class="info">
+    <h3>jewel weeks</h3>
+    <p class="sub">interior decorating</p>
+    <h4>Biography</h4>
+    <p>Based in Toronto, I specialize in bringing cozy vintage elements in harmony with clean minimalism. Please get in touch if you want to learn about working with me.</p>
+    <p>"If we are lucky, our decorating reflects our families, passions, our collections- our lives. It's not just how our homes look, but how they work, enhancing our daily routines, offering comfort and sanctuary, and being at the centre of our memories." -Gael Towey, Creative Director, Martha Stewart Living</p>
+    <p>"If you wisely invest in beauty, it will remain with you all the days of your life." -Frank Lloyd Wright</p>
+    <h4>Contact Jewel</h4>
+    <dl>
+      <dt>email</dt><dd><a href="mailto:jewel@jewelweeks.ca">jewel@jewelweeks.ca</a></dd>
+      <dt>phone</dt><dd>416 408-4325</dd>
+    </dl>
+  </div>
+</div>
+
+<div class="ov lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="x" data-close aria-label="Close">×</button>
+  <button class="nav prev" id="prev" aria-label="Previous image">‹</button>
+  <img id="lbImg" alt="">
+  <button class="nav next" id="next" aria-label="Next image">›</button>
+  <div class="cap" id="lbCap"></div>
+</div>
+
+<script>
+{
+  // overlays
+  const open = id => { document.getElementById(id).classList.add("open"); document.body.style.overflow = "hidden"; };
+  const closeAll = () => { document.querySelectorAll(".ov.open").forEach(o => o.classList.remove("open")); document.body.style.overflow = ""; };
+  document.getElementById("menuBtn").addEventListener("click", () => open("menu"));
+  document.getElementById("infoBtn").addEventListener("click", () => open("info"));
+  document.querySelectorAll("[data-close]").forEach(b => b.addEventListener("click", closeAll));
+  document.getElementById("menuList").addEventListener("click", e => { if (e.target.closest("a")) closeAll(); });
+
+  // lightbox
+  // photos are plain links in the HTML; the viewer is an enhancement on top
+  let cur = null, title = "", idx = 0;
+  const lbImg = document.getElementById("lbImg"), lbCap = document.getElementById("lbCap");
+  const show = () => { lbImg.src = cur[idx].getAttribute("href"); lbImg.alt = title + ", image " + (idx+1); lbCap.textContent = title + "  " + (idx+1) + " / " + cur.length; };
+  document.getElementById("albums").addEventListener("click", e => {
+    const a = e.target.closest("a.ph"); if (!a) return;
+    e.preventDefault();
+    const album = a.closest(".album");
+    title = album.dataset.title;
+    cur = [...album.querySelectorAll("a.ph")].sort((x, y) => x.dataset.i - y.dataset.i);
+    idx = cur.indexOf(a); show(); open("lb");
+  });
+  const step = d => { if (!cur) return; idx = (idx + d + cur.length) % cur.length; show(); };
+  document.getElementById("prev").addEventListener("click", () => step(-1));
+  document.getElementById("next").addEventListener("click", () => step(1));
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") closeAll();
+    if (document.getElementById("lb").classList.contains("open")) { if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1); }
+  });
+
+  // bar turns white over albums and shows the current album title
+  const bar = document.getElementById("bar"), now = document.getElementById("now");
+  const hero = document.getElementById("top");
+  const onScroll = () => {
+    const pastHero = hero.getBoundingClientRect().bottom < 90;
+    bar.classList.toggle("solid", pastHero);
+    let t = "";
+    document.querySelectorAll(".album, .about").forEach(s => { if (s.getBoundingClientRect().top < 120) t = s.dataset.title; });
+    now.textContent = t;
+  };
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+}
+</script>
+</body>
+</html>
